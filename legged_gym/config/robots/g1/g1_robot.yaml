@@ -1,0 +1,43 @@
+file: '{LEGGED_GYM_ROOT_DIR}/../assets/g1/g1_custom_collision_with_fixed_hand.urdf'
+
+# for both joint and link name
+torso_name: 'pelvis'  # humanoid pelvis part
+chest_name: 'imu_in_torso'  # humanoid chest part
+
+# for link name
+thigh_name: 'hip'
+shank_name: 'knee'
+foot_name: 'ankle_roll_link'  # foot_pitch is not used
+waist_name: ['torso_link', 'waist_roll_link', 'waist_yaw_link']
+upper_arm_name: 'shoulder_roll_link'
+lower_arm_name: 'elbow_link'
+hand_name: ['right_rubber_hand', 'left_rubber_hand']
+
+feet_bodies: ['left_ankle_roll_link', 'right_ankle_roll_link']
+n_lower_body_dofs: 12
+
+penalize_contacts_on: ["shoulder", "elbow", "hip", "knee"]
+terminate_after_contacts_on: ['torso_link']
+
+#: Inertia:
+# shoulder, elbow, and ankle: 0.139 * 1e-4 * 16**2 + 0.017 * 1e-4 * (46/18 + 1)**2 + 0.169 * 1e-4: 0.003597
+# waist, hip pitch & yaw: 0.489 * 1e-4 * 14.3**2 + 0.098 * 1e-4 * 4.5**2 + 0.533 * 1e-4: 0.0103
+# knee, hip roll: 0.489 * 1e-4 * 22.5**2 + 0.109 * 1e-4 * 4.5**2 + 0.738 * 1e-4: 0.0251
+# wrist: 0.068 * 1e-4 * 25**2: 0.00425
+
+dof_armature: [
+  0.0103, 0.0251, 0.0103, 0.0251, 0.003597, 
+  0.003597,
+  0.0103, 0.0251, 0.0103, 0.0251, 0.003597, 
+  0.003597,
+  0.0103,0.0103,0.0103,
+  0.003597,0.003597,0.003597,0.003597,0.003597,0.003597,0.003597,0.003597
+  ]
+
+waist_dof_idx: [13, 14]
+ankle_dof_idx: [4, 5, 10, 11]
+
+collapse_fixed_joints: False
+
+augment_body_pos_function: g1_body_from_38_to_52
+

@@ -1,0 +1,15 @@
+base_move_mode: towards
+force_des: 50.0
+minimal_root_displacement: 0.001
+
+approach: {scale: 20.0}
+base_move: {scale: 5.0}
+drift: {scale: 1.0}
+force: {scale: 10.0}
+forward_progress: {scale: 20.0}
+gait_enforcement: {scale: 5.0}
+look_at_object: {scale: 20.0}
+tilt_penalty: {scale: 1.0}
+tracking_feet_height: {scale: 5.0}
+upright_pitch: {scale: -2.0}
+velocity_penalty: {scale: 10.0}

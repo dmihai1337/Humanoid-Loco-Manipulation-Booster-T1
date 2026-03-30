@@ -1,0 +1,11 @@
+# @package _global_
+defaults:
+  - /tasks/visual_mimic_t1_priv_base
+  - /robots/t1/t1_robot_adjustments@_global_
+  - /mixin_modules/box_adjustments
+  - /mixin_modules/keybodies_9
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  obs_type: 'priv'
+  enable_mimic: False

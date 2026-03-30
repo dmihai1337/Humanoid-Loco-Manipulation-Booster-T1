@@ -1,0 +1,29 @@
+defaults:
+  - /defaults/default_control@control
+  - _self_
+
+control:
+  damping: {  
+    'hip_yaw': 2,
+    'hip_roll': 2,
+    'hip_pitch': 2,
+    'knee': 4,
+    'ankle': 2,
+    'waist': 4,
+    'shoulder': 5,
+    'elbow': 5,
+  }  # [N*m/rad]  # [N*m*s/rad]
+
+  stiffness: {
+    'hip_yaw': 100,
+    'hip_roll': 100,
+    'hip_pitch': 100,
+    'knee': 150,
+    'ankle': 40,
+    'waist': 150,
+    'shoulder': 40,
+    'elbow': 40,
+  }  # [N*m/rad]
+
+  action_scale: 0.5
+  decimation: 10

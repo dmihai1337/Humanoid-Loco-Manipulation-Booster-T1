@@ -1,0 +1,54 @@
+
+env_spacing: 3.0
+episode_length_s: 10
+history_len: 5
+n_priv: 0
+n_priv_latent: 65
+n_proprio: 80
+n_scan: 132
+num_actions: 30
+num_envs: 4096
+num_observations: 0
+num_privileged_obs: 0
+obs_type: priv
+rand_yaw_range: 1.2
+randomize_start_pos: true
+randomize_start_yaw: false
+send_timeouts: true
+# Needed for Humanoid Char
+extra_critic_obs: 0
+n_mimic_obs: 0
+normalize_obs: true
+record_video: false
+teleop_mode: false
+# Needed for Humanoid Mimic
+enable_early_termination: true
+enable_tar_obs: false
+global_obs: false
+pose_termination: true
+pose_termination_dist: 0.7
+rand_reset: true
+ref_char_offset: 0.0
+root_tracking_termination_dist: 0.7
+tar_obs_steps:
+- 1
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 35
+- 40
+- 45
+- 50
+- 55
+- 60
+- 65
+- 70
+- 75
+- 80
+- 85
+- 90
+- 95
+track_root: false

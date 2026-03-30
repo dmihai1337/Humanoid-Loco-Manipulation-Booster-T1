@@ -1,0 +1,21 @@
+# @package _global_
+defaults:
+  - /defaults/default_terrain@terrain
+  - /defaults/default_viewer@viewer
+  - /defaults/default_sim@sim
+  - /defaults/default_domain_rand@domain_rand
+  - /robots/g1/g1_control@_global_
+  - /defaults/default_commands@commands
+  - /defaults/default_env@env
+  - /defaults/default_noise@noise
+  - /defaults/default_normalization@normalization
+  - /defaults/default_play@play
+  - /defaults/default_motion@motion
+  - /rewards: visual_mimic_rewards
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  contact_buf_len: 10
+  history_encoding: true
+
+seed: 1

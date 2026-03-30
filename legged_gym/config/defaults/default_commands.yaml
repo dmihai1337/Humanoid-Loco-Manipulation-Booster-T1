@@ -1,0 +1,36 @@
+ang_vel_clip: 0.1
+crclm_incremnt:
+  ang_vel_yaw: 0.1
+  heading: 0.5
+  lin_vel_x: 0.1
+  lin_vel_y: 0.1
+curriculum: false
+heading_command: true
+lin_vel_clip: 0.1
+max_curriculum: 1.0
+max_ranges:
+  ang_vel_yaw:
+  - 0
+  - 0
+  heading:
+  - -1.6
+  - 1.6
+  lin_vel_x:
+  - 0.3
+  - 0.8
+  lin_vel_y:
+  - -0.3
+  - 0.3
+num_commands: 3
+ranges:
+  ang_vel_yaw:
+  - -0.6
+  - 0.6
+  lin_vel_x:
+  - -0.3
+  - 1.5
+  lin_vel_y:
+  - -0.3
+  - 0.3
+resampling_time: 3.0
+waypoint_delta: 0.7

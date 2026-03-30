@@ -1,0 +1,206 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/twist_motion_dataset_t1/twist_motion_dataset/ACCAD'
+motions:
+  - file: A1-_Stand_stageii.pkl
+    weight: 100.0
+    description: Stand stage II (variant 1)
+  - file: A1_-_Stand_stageii.pkl
+    weight: 100.0
+    description: Stand stage II (variant 2)
+  - file: A2-_Sway_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (variant 1)
+  - file: A2_-_Sway_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (variant 2)
+  - file: A2_-_Sway_t2_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (t2)
+  - file: A3-_Swing_arms_stageii.pkl
+    weight: 100.0
+    description: Swing arms stage II
+  - file: A3_-_Swing_stageii.pkl
+    weight: 100.0
+    description: Swing stage II (variant 1)
+  - file: A3_-_Swing_t2_stageii.pkl
+    weight: 100.0
+    description: Swing stage II (t2)
+  - file: A4-_Look_Around_stageii.pkl
+    weight: 100.0
+    description: Look around stage II
+  - file: A4_-_look_stageii.pkl
+    weight: 100.0
+    description: Look stage II (variant)
+  - file: A5_-_pick_up_box_stageii.pkl
+    weight: 100.0
+    description: Pick up box stage II (variant 1)
+  - file: A5-_Pick_up_box_stageii.pkl
+    weight: 100.0
+    description: Pick up box stage II (variant 2)
+  - file: A6-_Box_lift_stageii.pkl
+    weight: 100.0
+    description: Box lift stage II
+  - file: A6_-_lift_box_stageii.pkl
+    weight: 100.0
+    description: Lift box stage II (variant 1)
+  - file: A6-_lift_box_t2_stageii.pkl
+    weight: 100.0
+    description: Lift box stage II (t2)
+  - file: A7_-_crouch_stageii.pkl
+    weight: 100.0
+    description: Crouch stage II (variant 1)
+  - file: A14_-_stand_to_skip_stageii.pkl
+    weight: 100.0
+    description: Stand to skip stage II
+  - file: A15_-_skip_to_stand_stageii.pkl
+    weight: 100.0
+    description: Skip to stand stage II
+  - file: B1_-_stand_to_walk_stageii.pkl
+    weight: 100.0
+    description: Stand to walk stage II (B1 variant 1)
+  - file: B2_-_walk_to_stand_stageii.pkl
+    weight: 100.0
+    description: Walk to stand stage II (B2 variant 1)
+  - file: B2_-_walk_to_stand_t2_stageii.pkl
+    weight: 100.0
+    description: Walk to stand t2 stage II (B2 variant 2)
+  - file: B3_-_walk1_stageii.pkl
+    weight: 100.0
+    description: Walk 1 stage II (B3 variant 1)
+  - file: B4_-_stand_to_walk_back_stageii.pkl
+    weight: 100.0
+    description: Stand to walk back stage II (B4 variant 1)
+  - file: B4_-_Stand_to_Walk_backwards_stageii.pkl
+    weight: 100.0
+    description: Stand to walk backwards stage II (B4 variant 2)
+  - file: B5_-_walk_backwards_stageii.pkl
+    weight: 100.0
+    description: Walk backwards stage II (B5 variant 1)
+  - file: B5_-__Walk_backwards_stageii.pkl
+    weight: 100.0
+    description: Walk backwards stage II (B5 variant 2)
+  - file: B6_-_walk_backwards_to_stand_stageii.pkl
+    weight: 100.0
+    description: Walk backwards to stand stage II (B6 variant 1)
+  - file: B7_-_walk_backwards_turn_forwards_stageii.pkl
+    weight: 100.0
+    description: Walk backwards turn forwards stage II (B7 variant 1)
+  - file: B9_-__Walk_turn_left_90_stageii.pkl
+    weight: 100.0
+    description: Walk turn left 90 stage II (B9 variant 1)
+  - file: B9_-_walk_turn_left_(90)_stageii.pkl
+    weight: 100.0
+    description: Walk turn left (90) stage II (B9 variant 2)
+  - file: B10_-__Walk_turn_left_45_stageii.pkl
+    weight: 100.0
+    description: Walk turn left 45 stage II (B10 variant 1)
+  - file: B10_-_walk_turn_left_(45)_stageii.pkl
+    weight: 100.0
+    description: Walk turn left (45) stage II (B10 variant 2)
+  - file: B11_-__Walk_turn_left_135_stageii.pkl
+    weight: 100.0
+    description: Walk turn left 135 stage II (B11 variant 1)
+  - file: B11_-_walk_turn_left_(135)_stageii.pkl
+    weight: 100.0
+    description: Walk turn left (135) stage II (B11 variant 2)
+  - file: B12_-_walk_turn_right_(90)_stageii.pkl
+    weight: 100.0
+    description: Walk turn right (90) stage II (B12 variant 1)
+  - file: B13_-_walk_turn_right_(45)_stageii.pkl
+    weight: 100.0
+    description: Walk turn right (45) stage II (B13 variant 1)
+  - file: B13_-__Walk_turn_right_90_stageii.pkl
+    weight: 100.0
+    description: Walk turn right 90 stage II (B13 variant 2)
+  - file: B14_-_walk_turn_right_(135)_stageii.pkl
+    weight: 100.0
+    description: Walk turn right (135) stage II (B14 variant 1)
+  - file: B14_-__Walk_turn_right_45_stageii.pkl
+    weight: 100.0
+    description: Walk turn right 45 stage II (B14 variant 2)
+  - file: B14_-__Walk_turn_right_45_t2_stageii.pkl
+    weight: 100.0
+    description: Walk turn right 45 t2 stage II (B14 variant 3)
+  - file: B15_-_walk_turn_around_(same_direction)_stageii.pkl
+    weight: 100.0
+    description: Walk turn around (same direction) stage II (B15 variant 1)
+  - file: B15_-__Walk_turn_around_stageii.pkl
+    weight: 100.0
+    description: Walk turn around stage II (B15 variant 2)
+  - file: B16_-_walk_turn_change_direction_stageii.pkl
+    weight: 100.0
+    description: Walk turn change direction stage II (B16 variant 1)
+  - file: B17_-_walk_to_hop_to_walk1_stageii.pkl
+    weight: 100.0
+    description: Walk to hop to walk 1 stage II (B17 variant 1)
+  - file: B17_-__Walk_to_hop_to_walk_a_stageii.pkl
+    weight: 100.0
+    description: Walk to hop to walk a stage II (B17 variant 2)
+  - file: B17_-__Walk_to_hop_to_walk_stageii.pkl
+    weight: 100.0
+    description: Walk to hop to walk stage II (B17 variant 3)
+  - file: B18_-_walk_to_leap_to_walk_stageii.pkl
+    weight: 100.0
+    description: Walk to leap to walk stage II (B18 variant 1)
+  - file: B18_-__Walk_to_leap_to_walk_stageii.pkl
+    weight: 100.0
+    description: Walk to leap to walk stage II (B18 variant 2)
+  - file: B18_-__Walk_to_leap_to_walk_t2_stageii.pkl
+    weight: 100.0
+    description: Walk to leap to walk t2 stage II (B18 variant 3)
+  - file: B18_-__Walk_to_leap_to_walk_t3_stageii.pkl
+    weight: 100.0
+    description: Walk to leap to walk t3 stage II (B18 variant 4)
+  - file: B19_-_walk_to_pick_up_box_stageii.pkl
+    weight: 100.0
+    description: Walk to pick up box stage II (B19 variant 1)
+  - file: B19_-__Walk_to_pickup_box_stageii.pkl
+    weight: 100.0
+    description: Walk to pickup box stage II (B19 variant 2)
+  - file: B20_-_walk_with_box_stageii.pkl
+    weight: 100.0
+    description: Walk with box stage II (B20 variant 1)
+  - file: B20_-__Walk_with_box_stageii.pkl
+    weight: 100.0
+    description: Walk with box stage II (B20 variant 2)
+  - file: B21_-__put_down_box_to_walk_a_stageii.pkl
+    weight: 100.0
+    description: Put down box to walk a stage II (B21 variant 1)
+  - file: B21_-__put_down_box_to_walk_stageii.pkl
+    weight: 100.0
+    description: Put down box to walk stage II (B21 variant 2)
+  - file: B21_-_put_down_box_to_walk_stageii.pkl
+    weight: 100.0
+    description: Put down box to walk stage II (B21 variant 3)
+  - file: B21_s2_-_put_down_box_to_walk_stageii.pkl
+    weight: 100.0
+    description: Put down box to walk stage II (B21 s2 variant)
+  - file: B21_s3_-_put_down_box_to_walk_stageii.pkl
+    weight: 100.0
+    description: Put down box to walk stage II (B21 s3 variant)
+  - file: B22_-__side_step_left_stageii.pkl
+    weight: 100.0
+    description: Side step left stage II (B22 variant 1)
+  - file: B22_-_side_step_left_stageii.pkl
+    weight: 100.0
+    description: Side step left stage II (B22 variant 2)
+  - file: B23_-__side_step_right_stageii.pkl
+    weight: 100.0
+    description: Side step right stage II (B23 variant 1)
+  - file: B23_-_side_step_right_stageii.pkl
+    weight: 100.0
+    description: Side step right stage II (B23 variant 2)
+  - file: B24_-_walk_to_crouch_stageii.pkl
+    weight: 100.0
+    description: Walk to crouch stage II (B24 variant 2)
+  - file: B25_-_crouch_to_walk1_stageii.pkl
+    weight: 100.0
+    description: Crouch to walk 1 stage II (B25 variant 1)
+  - file: B26_-__walk_to_skip_stageii.pkl
+    weight: 100.0
+    description: Walk to skip stage II (B26 variant 1)
+  - file: B27_-skip_to_walk1_stageii.pkl
+    weight: 100.0
+    description: Skip to walk 1 stage II (B27 variant 1)
+  - file: B27_-__skip_to_walk_a_stageii.pkl
+    weight: 100.0
+    description: Skip to walk a stage II (B27 variant 2)

@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - /ppo_default/ppo_default@_global_
+  - /ppo_default/ppo_teacher_default@_global_ 
+  - _self_
+
+policy:
+  action_std: [
+      0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, # 12
+      0.4, 0.4, 0.4,                                             # 3
+      0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5                     # 8
+  ]

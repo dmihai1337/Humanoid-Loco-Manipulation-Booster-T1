@@ -1,0 +1,3 @@
+action_scale: 0.5
+control_type: P
+decimation: 10

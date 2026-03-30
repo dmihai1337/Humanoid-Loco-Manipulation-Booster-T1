@@ -1,0 +1,17 @@
+# @package _global_
+defaults:
+  - /tasks/visual_mimic_g1_priv_base
+  - /robots/g1/g1_robot_adjustments@_global_
+  - /mixin_modules/box_adjustments
+  - /mixin_modules/frozen_student_adjustments
+  - /defaults/default_visual@visual
+  - /rewards/high_level_box_rewards@rewards
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  obs_type: 'priv'
+  enable_mimic: False
+  enable_camera_viz: false
+  root_state_observation_size: 3
+  use_box_in_proprio: true
+  use_visual_obs: false

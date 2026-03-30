@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - /ppo_default/ppo_default@_global_
+  - /ppo_default/ppo_student_default@_global_ 
+  - _self_
+
+policy:  
+  action_std: [
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, # 12
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, # 24
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0  # 36
+  ]

@@ -1,0 +1,5 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/twist_motion_dataset_t1/twist_motion_dataset/ACCAD'
+motions:
+  - file: A6-_Box_lift_stageii.pkl
+    weight: 100.0
+    description: Box lift stage II

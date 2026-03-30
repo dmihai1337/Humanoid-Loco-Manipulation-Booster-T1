@@ -1,0 +1,20 @@
+# @package _global_
+defaults:
+  - /tasks/visual_mimic_t1_priv_base
+  - /robots/t1/t1_robot_low_level@_global_
+  - /mixin_modules/keybodies_11
+  - /rewards/tracking_rewards@rewards
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  obs_type: 'priv'
+  enable_mimic: True
+  num_actions: 23
+  history_len: 10
+  root_state_observation_size: 3
+
+rewards:
+  regularization_scale: 1.0
+
+motion:
+  motion_file: "{LEGGED_GYM_ROOT_DIR}/motion_data_configs/t1/accad_ab_dataset.yaml"

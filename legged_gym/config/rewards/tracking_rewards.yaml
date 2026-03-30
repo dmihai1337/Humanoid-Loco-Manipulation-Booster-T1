@@ -1,0 +1,6 @@
+feet_air_time               : {'scale': 5.0}
+tracking_joint_dof          : {'scale': 0.6}
+tracking_joint_vel          : {'scale': 0.2}
+tracking_keybody_pos        : {'scale': 2.0}
+tracking_root_pose          : {'scale': 0.6}
+tracking_root_vel           : {'scale': 1.0}

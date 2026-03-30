@@ -1,0 +1,4688 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/twist_motion_dataset_t1'
+motions:
+- file: ACCAD/B10_-__Walk_turn_left_45_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B10_-_walk_turn_left_(45)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B11_-__Walk_turn_left_135_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B11_-_walk_turn_left_(135)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B12_-_walk_turn_right_(90)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B13_-__Walk_turn_right_90_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B13_-_walk_turn_right_(45)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B14_-__Walk_turn_right_45_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B14_-__Walk_turn_right_45_t2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B14_-_walk_turn_right_(135)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B15_-__Walk_turn_around_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B15_-_walk_turn_around_(same_direction)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B16_-_walk_turn_change_direction_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B17_-__Walk_to_hop_to_walk_a_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B17_-__Walk_to_hop_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B17_-_walk_to_hop_to_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B18_-__Walk_to_leap_to_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B18_-__Walk_to_leap_to_walk_t2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B18_-__Walk_to_leap_to_walk_t3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B18_-_walk_to_leap_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B19_-__Walk_to_pickup_box_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B19_-_walk_to_pick_up_box_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B1_-_stand_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B20_-__Walk_with_box_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B20_-_walk_with_box_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B21_-__put_down_box_to_walk_a_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B21_-__put_down_box_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B21_-_put_down_box_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B21_s2_-_put_down_box_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B21_s3_-_put_down_box_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B24_-__walk_to_crouch_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B24_-_walk_to_crouch_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B25_-_crouch_to_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B26_-__walk_to_skip_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B27_-__skip_to_walk_a_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B27_-skip_to_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B2_-_walk_to_stand_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B2_-_walk_to_stand_t2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B3_-_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B4_-_Stand_to_Walk_backwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B4_-_stand_to_walk_back_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B5_-__Walk_backwards_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/B5_-_walk_backwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B6_-_walk_backwards_to_stand_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B7_-_walk_backwards_turn_forwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B9_-__Walk_turn_left_90_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/B9_-_walk_turn_left_(90)_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/C18_-_run_to_hop_to_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/C19_-__run_to_hop_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/C19_-_run_to_jump_to_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/C20_-__run_to_jump_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/C4_-_Run_to_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/C4_-_run_to_walk_a_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/C4_-_run_to_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/C5_-_walk_to_run_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/D2_-_walk_to_ready_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/D5_-_ready_to_walk_away_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: ACCAD/D7_-_walk_to_bow_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/QkWalk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B10_-_Walk_turn_left_45_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B13_-_Walk_turn_right_45_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B15_-_Walk_turn_around_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B16_-_Walk_turn_change_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B17_-_Walk_2_hop_2_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B21_-_Put_Down_Box_to_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B22_-_Side_step_left_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B23_-_Side_step_right_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/Walk_B4_-_Stand_to_Walk_Back_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: ACCAD/walkdog_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub001_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub001_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub001_0017_circle_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub002_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub002_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub002_0021_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub003_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub003_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub003_0021_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub004_0004_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub004_0005_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub004_0019_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub005_0004_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub005_0005_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub006_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub006_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub006_0021_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub007_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub007_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub008_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub008_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub008_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub008_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub009_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub009_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub009_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub009_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub009_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub010_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub010_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub010_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub010_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub010_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub011_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub011_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub011_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub011_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub011_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub012_0004_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub012_0005_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub012_0006_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub012_0007_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub012_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub014_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub014_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub014_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub014_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub014_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub015_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub015_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub015_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub015_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub016_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub016_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub016_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub016_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub017_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub017_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub017_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub017_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub017_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub018_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub018_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub018_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub018_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub018_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub020_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub020_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub020_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub020_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub020_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub021_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub021_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub021_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub021_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub021_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub022_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub022_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub022_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub022_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub022_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub023_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub023_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub023_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub023_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub023_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub024_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub024_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub024_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub024_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub025_0004_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub025_0005_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub025_0006_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub025_0007_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub025_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub026_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub026_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub026_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub026_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub026_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub027_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub027_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub027_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub027_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub027_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub028_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub028_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub028_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub028_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub029_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub029_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub029_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub029_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub029_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub030_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub030_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub030_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub030_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub031_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub031_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub031_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub031_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub031_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub032_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub032_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub032_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub032_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub032_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub033_0004_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub033_0006_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub034_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub034_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub034_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub034_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub034_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub035_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub035_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub035_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub035_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub036_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub036_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub036_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub036_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub036_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub037_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub037_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub037_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub037_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub037_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub038_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub038_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub038_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub038_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub038_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub039_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub039_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub039_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub039_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub039_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub040_0000_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub040_0001_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub041_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub041_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub041_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub041_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub042_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub042_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub042_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub042_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub042_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub043_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub043_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub043_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub043_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub043_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub044_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub044_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub044_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub044_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub044_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub045_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub045_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub045_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub045_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub045_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub046_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub046_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub046_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub046_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub046_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub047_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub047_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub047_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub047_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub047_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub048_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub048_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub048_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub048_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub048_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub049_0003_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub049_0004_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub049_0005_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub049_0006_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub049_0025_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub050_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub050_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub050_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub050_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub050_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub051_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub051_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub051_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub051_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub051_0027_circle_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub052_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub052_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub052_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub053_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub053_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub053_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub053_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub053_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub054_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub054_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub054_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub054_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub055_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub055_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub055_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub055_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub056_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub056_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub056_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub056_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub056_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub057_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub057_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub057_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub057_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub057_0009_normal_walk5_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub058_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub058_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub058_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub058_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub058_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub059_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub059_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub059_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub059_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub059_0028_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub060_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub060_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub060_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub060_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub060_0027_circle_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub060_0028_circle_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub061_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub061_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub061_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub061_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub061_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub062_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub062_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub062_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub062_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub062_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub063_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub063_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub063_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub063_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub063_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub064_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub064_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub064_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub064_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub064_0027_circle_walk_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub065_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub065_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub065_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub065_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub065_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub066_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub066_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub066_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub066_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub067_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub067_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub067_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub067_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub067_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub068_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub068_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub068_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub068_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub068_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub069_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub069_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub069_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub069_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub069_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub070_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub070_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub070_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub070_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub070_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub071_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub071_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub071_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub071_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub072_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub072_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub072_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub072_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub072_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub073_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub073_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub073_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub073_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub073_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub074_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub074_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub074_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub075_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub075_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub075_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub076_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub076_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub076_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub076_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub076_0027_circle_walk_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub077_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub077_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub077_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub077_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub077_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub078_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub078_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub078_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub078_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub078_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub079_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub079_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub079_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub079_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub079_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub080_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub080_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub080_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub080_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub080_0027_circle_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub081_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub081_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub081_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub081_0008_normal_walk4_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub081_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub083_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub083_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub083_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub083_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub083_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub084_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub084_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub084_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub084_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub084_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub085_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub085_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub085_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub085_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub085_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub086_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub086_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub086_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub086_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub087_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub087_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub087_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub087_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub087_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub088_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub088_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub088_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub088_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub089_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub089_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub089_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub089_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub089_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub090_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub090_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub090_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub090_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub091_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub091_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub091_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub091_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub091_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub092_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub092_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub092_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub092_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub092_0023_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub093_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub093_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub093_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub093_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub093_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub094_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub094_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub094_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub094_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub094_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub095_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub095_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub095_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub095_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub095_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub096_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub096_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub096_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub096_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub097_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub097_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub097_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub097_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub097_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub098_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub098_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub098_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub098_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub098_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub099_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub099_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub099_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub099_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub099_0027_circle_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub100_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub100_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub100_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub100_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub100_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub101_0004_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub101_0005_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub101_0006_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub101_0007_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub101_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub102_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub102_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub102_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub102_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub102_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub103_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub103_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub103_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub103_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub103_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub104_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub104_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub104_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub104_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub104_0027_circle_walk_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub105_0005_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub105_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub105_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub105_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub106_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub106_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub106_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub106_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub106_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub108_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub108_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub108_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub109_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub109_0006_normal_walk2_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub109_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub109_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub109_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub112_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub112_0006_normal_walk2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub112_0007_normal_walk3_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub112_0008_normal_walk4_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub112_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub113_0000_normal_walk1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub114_0005_normal_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub114_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub114_0007_normal_walk3_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub114_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub114_0026_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: BMLrub/rub115_0005_normal_walk1_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub115_0006_normal_walk2_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub115_0007_normal_walk3_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: BMLrub/rub115_0008_normal_walk4_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: BMLrub/rub115_0027_circle_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-01-normal-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-01-normal-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-01-normal-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-01-normal-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-02-drank-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-02-drank-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-02-drank-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-02-drank-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-02-drank-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-03-sneak-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-03-sneak-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-03-sneak-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-03-sneak-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-03-sneak-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-04-fast-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-04-fast-frederic_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-04-fast-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-04-fast-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-04-fast-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-05-backward-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-06-catwalk-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-06-catwalk-frederic_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-06-catwalk-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-06-catwalk-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-06-catwalk-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-ichige_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-07-moonwalk-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-08-lookfor-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-08-lookfor-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-08-lookfor-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-08-lookfor-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-08-lookfor-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-09-handbag-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-09-handbag-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-09-handbag-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-09-handbag-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-10-shoulder_bag-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-10-shoulder_bag-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-10-shoulder_bag-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-10-shoulder_bag-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-11-baggage_on_the_head-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-11-baggage_on_the_head-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-11-baggage_on_the_head-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-11-baggage_on_the_head-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-11-baggage_on_the_head-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-12-underarm_bag-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-13-baggage_on_the_shoulder-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-13-baggage_on_the_shoulder-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-13-baggage_on_the_shoulder-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-14-backpack-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-14-backpack-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-14-backpack-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-15-pull-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-15-pull-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-15-pull-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-16-push_by_hand-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-16-push_by_hand-kaiwa_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-16-push_by_hand-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-16-push_by_hand-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-17-push_by_back-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-17-push_by_back-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-18-shuffle_forward-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-18-shuffle_forward-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-18-shuffle_forward-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-19-shuffle_backward-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-19-shuffle_backward-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-19-shuffle_backward-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-20-cane-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-21-one_leg-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-21-one_leg-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-21-one_leg-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-22-look_around-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-22-look_around-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-23-shuffle_oneleg-aita_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-23-shuffle_oneleg-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-23-shuffle_oneleg-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-23-shuffle_oneleg-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-24-listless-kaiwa_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-24-listless-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-24-listless-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-25-tired-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-25-tired-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-25-tired-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-26-exhausted-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-26-exhausted-kaiwa_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-26-exhausted-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-26-exhausted-kudo_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-27-thinking-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-27-thinking-kaiwa_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-27-thinking-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-28-look_up-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-28-look_up-shiono_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-28-look_up-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-29-look_down-hamada_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-29-look_down-ichige_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-29-look_down-kaiwa_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-29-look_down-kanno_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: EyesJapanDataset/walk-29-look_down-takiguchi_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject1_Karim_INF_TalkingWalking_S1_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject1_Karim_RGB_TalkingWalking_S1_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject2_Aude_INF_TalkingWalking_S2_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject2_Aude_RGB_TalkingWalking_S2_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject3_Medhi_INF_TalkingWalking_S3_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject3_Medhi_RGB_TalkingWalking_S3_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject4_Carine_INF_TalkingWalking_S4_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HUMAN4D/Subject4_Carine_RGB_TalkingWalking_S4_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: HumanEva/S1_Walking_3.pkl
+  weight: 0.1
+  description: walking motion
+- file: HumanEva/S2_Walking_1.pkl
+  weight: 0.1
+  description: walking motion
+- file: HumanEva/S2_Walking_3.pkl
+  weight: 0.1
+  description: walking motion
+- file: HumanEva/S3_Walking_3.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/10_WalkingStraightBackwards10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle03_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards01_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards02_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards03_1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards04_1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards05_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards06_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards07_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards08_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards09_1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightBackwards10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/11_WalkingStraightForwards10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle11_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInClockwiseCircle12_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightBackwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards01_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards04_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards05_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards06_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards07_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards08_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards09_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/12_WalkingStraightForwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_run02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_run05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_run10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/167_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/167_walking_slow11_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_fast10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/183_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_run10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/183_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/205_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/205_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_run10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/205_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/205_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/291_nordic_walking03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/291_walk_like_an_egyptian01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/291_walk_like_an_egyptian05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/291_walking02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/291_walking03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_fast10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run02_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/314_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_run10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/314_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_fast10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_run10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/317_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_fast08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_fast09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_medium03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_medium09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_run10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_slow04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_slow06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/348_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/348_walking_slow10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/359_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_fast10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/359_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_6m_straight_line04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_6m_straight_line06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_left_support02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_left_support06_FrqONi5_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_left_support06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_left_support_table01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_left_support_table08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_right_support02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_right_support_table02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_right_support_table06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walk_with_support01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_support02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_support03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_support04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_support05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walk_with_support06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_fast10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_forward_4steps_right_02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_forward_4steps_right_04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_forward_4steps_right_05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_forward_4steps_right_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_medium01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium06_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/3_walking_medium07_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/3_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_run02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_run03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_run04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_run05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_run06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/3_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow07_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/3_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/3_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/424_walking_fast01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_fast10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_medium10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_run10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow09_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/424_walking_slow10_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/425_walking_01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_11_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_fast07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/425_walking_slow11_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightBackwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/4_WalkingStraightForward09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_left10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_slow_with_handrail_table_beam_right10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_left10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_beam_right10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_left10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_right10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_left11_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_beam_right10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left001_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left002_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left003_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left004_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left005_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left006_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left007_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left008_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left009_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_left010_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right001_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right002_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right003_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right004_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right005_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right006_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right007_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right008_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right009_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_handrail_table_right010_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_left10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/675_walk_with_table_right10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle01_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle02_1_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle03_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle04_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle05_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle06_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle07_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle08_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle01_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle02_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle03_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle04_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle05_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle06_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle07_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle08_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle09_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkInCounterClockwiseCircle10_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards07_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/6_WalkingStraightBackwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle08_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards01_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards05_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards06_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards07_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards08_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards09_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightBackwards10_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards01_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards02_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards03_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards04_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards06_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards08_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/7_WalkingStraightForwards10_stageii.pkl
+  weight: 5.0
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightBackwards10_1_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/8_WalkingStraightForwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkInCounterClockwiseCircle10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightBackwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_WalkingStraightForwards10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_medium10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_run01_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run02_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run03_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run04_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run05_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run06_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_run08_stageii.pkl
+  weight: 100.0
+  description: walking motion
+- file: KIT/9_walking_run09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_run10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow01_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow02_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow03_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow04_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow05_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow06_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow07_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow08_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow09_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: KIT/9_walking_slow10_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: SSM/walking.pkl
+  weight: 0.1
+  description: walking motion
+- file: SSM/walking_01.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s1_walking1.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s1_walking2.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s1_walking3.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s2_walking1.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s2_walking2.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s2_walking3.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s3_walking1.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s3_walking2.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s3_walking3.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s4_walking2.pkl
+  weight: 0.1
+  description: walking motion
+- file: TotalCapture/s5_walking2.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/JOOF_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/JOOF_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/airkick_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_jumpinplace_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_kick_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_longjump_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_push_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_runbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_running_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_stand2_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_stand_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_turntwist180_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/crouchwalk_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/dance_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/devishdance_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/jumpingjacks_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/jumpingtwist_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/jumpinplace_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/kick_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/punchboxing_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/punchkarate_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/punchkarate_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/run_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/turntwist_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/turntwist_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/twistdance_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walkbackwards_jumpinplace_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walkbackwards_push_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walkbackwards_stand_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walkbackwards_turntwist180_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_jumpingtwist360_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_jumpinplace_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_kick_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_push_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_runbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_running_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_stand_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_turntwist180_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_walk_stageii.pkl
+  weight: 0.1
+  description: walking motion
+- file: Transitions/walksideways_walkbackwards_stageii.pkl
+  weight: 0.1
+  description: walking motion

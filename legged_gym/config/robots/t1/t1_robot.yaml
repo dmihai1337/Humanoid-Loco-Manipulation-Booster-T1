@@ -1,0 +1,52 @@
+angular_damping: 0.0
+armature: 0.0
+collapse_fixed_joints: false
+default_dof_drive_mode: 3
+density: 0.001
+disable_gravity: false
+file: '{LEGGED_GYM_ROOT_DIR}/../assets/T1/T1_serial_with_tip.urdf'
+fix_base_link: false
+flip_visual_attachments: false
+foot_name: foot_link
+linear_damping: 0.0
+max_angular_velocity: 1000.0
+max_linear_velocity: 1000.0
+penalize_contacts_on:
+- AL
+- AR
+- Hip
+- Shank
+- Ankle
+replace_cylinder_with_capsule: true
+self_collisions: 0
+terminate_after_contacts_on:
+- Waist
+- Trunk
+thickness: 0.01
+xml_file: ''
+# Needed for Humanoid Char and later
+lower_body_dofs_at_end: true
+n_lower_body_dofs: 12
+# Needed for T1 Visual Mimic and later
+chest_name: Trunk
+dof_armature: []
+feet_bodies:
+- left_foot_link
+- right_foot_link
+hand_name:
+- right_hand_link
+- left_hand_link
+- right_hand_tip
+- left_hand_tip
+lower_arm_name: hand
+shank_name: Shank
+thigh_name: Hip
+torso_name: Waist
+upper_arm_names:
+- AL
+- AR
+waist_name:
+- Waist
+- Trunk
+waist_dof_idx: [10]
+ankle_dof_idx: [15, 16, 21, 22]

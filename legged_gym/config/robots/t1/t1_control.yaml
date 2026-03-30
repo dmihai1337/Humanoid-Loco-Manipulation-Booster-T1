@@ -1,0 +1,53 @@
+defaults:
+  - /defaults/default_control@control
+  - _self_
+
+control:
+  damping:
+    AAHead_yaw: 1.0
+    Head_pitch: 1.0
+    Left_Shoulder_Pitch: 1.0
+    Left_Shoulder_Roll: 1.0
+    Left_Elbow_Pitch: 1.0
+    Left_Elbow_Yaw: 1.0
+    Right_Shoulder_Pitch: 1.0
+    Right_Shoulder_Roll: 1.0
+    Right_Elbow_Pitch: 1.0
+    Right_Elbow_Yaw: 1.0
+    Waist: 2.0
+    Left_Hip_Pitch: 2.0
+    Left_Hip_Roll: 2.0
+    Left_Hip_Yaw: 2.0
+    Left_Knee_Pitch: 2.0
+    Left_Ankle_Pitch: 2.0
+    Left_Ankle_Roll: 2.0
+    Right_Hip_Pitch: 2.0
+    Right_Hip_Roll: 2.0
+    Right_Hip_Yaw: 2.0
+    Right_Knee_Pitch: 2.0
+    Right_Ankle_Pitch: 2.0
+    Right_Ankle_Roll: 2.0
+  stiffness:
+    AAHead_yaw: 4.0
+    Head_pitch: 4.0
+    Left_Shoulder_Pitch: 4.0
+    Left_Shoulder_Roll: 4.0
+    Left_Elbow_Pitch: 4.0
+    Left_Elbow_Yaw: 4.0
+    Right_Shoulder_Pitch: 4.0
+    Right_Shoulder_Roll: 4.0
+    Right_Elbow_Pitch: 4.0
+    Right_Elbow_Yaw: 4.0
+    Waist: 80.0
+    Left_Hip_Pitch: 80.0
+    Left_Hip_Roll: 80.0
+    Left_Hip_Yaw: 80.0
+    Left_Knee_Pitch: 80.0
+    Left_Ankle_Pitch: 30.0
+    Left_Ankle_Roll: 30.0
+    Right_Hip_Pitch: 80.0
+    Right_Hip_Roll: 80.0
+    Right_Hip_Yaw: 80.0
+    Right_Knee_Pitch: 80.0
+    Right_Ankle_Pitch: 30.0
+    Right_Ankle_Roll: 30.0

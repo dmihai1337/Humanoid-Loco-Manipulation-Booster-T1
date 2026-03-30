@@ -1,0 +1,10 @@
+runner:
+  runner_class_name: 'OnPolicyRunnerMimic'
+  policy_class_name: 'ActorCriticMimic'
+  algorithm_class_name: 'PPO'
+  warm_iters: 0
+
+algorithm:
+  dagger_coef               : 0.0 # not used
+  dagger_coef_anneal_steps  : 0 # not used
+  dagger_coef_min           : 0.0 # not used

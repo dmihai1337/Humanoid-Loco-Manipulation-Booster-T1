@@ -1,0 +1,11 @@
+add_noise: true
+noise_level: 1.0
+noise_scales:
+  ang_vel: 0.1
+  dof_pos: 0.01
+  dof_vel: 0.1
+  gravity: 0.05
+  lin_vel: 0.1
+  imu: 0.1
+# Humanoid Char and Beyond
+noise_increasing_steps: 3000

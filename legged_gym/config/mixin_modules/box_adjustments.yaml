@@ -1,0 +1,21 @@
+# @package _global_
+box:
+  density: 5.0
+  fixed_base: false
+  friction: 0.2
+  obs_local: true
+  obs_vel: true
+  offset:
+  - 2.0
+  - 0.0
+  - 0.0
+  restitution: 0.0
+  size:
+  - 1.0
+  - 1.0
+  - 1.0
+
+env:
+  n_box_obs: 6
+terrain:
+  mesh_type: plane

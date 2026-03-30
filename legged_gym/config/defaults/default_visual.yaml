@@ -1,0 +1,15 @@
+embed_dim: 384
+enabled: false
+encoder_type: dinov2
+far_clip: 2.0
+freeze_encoder: true
+height: 84
+horizontal_fov: 87
+near_clip: 0.01
+normalize_depth: true
+normalize_rgb: true
+update_interval: 1
+use_depth: true
+use_gpu_tensors: true
+use_rgb: false
+width: 84

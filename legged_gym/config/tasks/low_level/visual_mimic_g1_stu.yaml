@@ -1,0 +1,20 @@
+# @package _global_
+defaults:
+  - /tasks/visual_mimic_g1_priv_base
+  - /robots/g1/g1_robot_adjustments@_global_
+  - /rewards/tracking_rewards@rewards
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  obs_type: 'student'
+  enable_mimic: True
+  num_actions: 23
+  history_len: 10
+  extra_critic_obs: 0
+  root_state_observation_size: 3
+
+rewards:
+  regularization_scale: 1.0
+
+motion:
+  motion_file: "{LEGGED_GYM_ROOT_DIR}/motion_data_configs/g1/twist_dataset.yaml"

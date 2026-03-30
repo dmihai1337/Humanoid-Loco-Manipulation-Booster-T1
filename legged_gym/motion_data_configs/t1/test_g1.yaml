@@ -1,0 +1,9 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/humanoid-motion-imitation/track_dataset/twist_motion_dataset'
+motions:
+- file: mocap/walk.pkl
+  weight: 100.0
+  description: general movement
+# motions:
+# -  file: accad/B3___walk1.pkl
+#    weight: 1.0
+#    description: general movement

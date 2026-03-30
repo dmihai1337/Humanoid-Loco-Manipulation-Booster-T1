@@ -1,0 +1,50 @@
+# config.yaml
+seed: 1
+
+policy:
+  init_noise_std: 1.0
+  actor_hidden_dims: [512, 512, 256, 128]
+  critic_hidden_dims: [512, 512, 256, 128]
+  priv_encoder_dims: [64, 20]
+  activation: 'silu' # options: elu, relu, selu, crelu, lrelu, tanh, sigmoid
+  tanh_encoder_output: false
+  fix_action_std: false
+  obs_context_len: 11
+  layer_norm: true
+  motion_latent_dim: 128
+  action_std: []
+
+algorithm:
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  clip_param: 0.2
+  entropy_coef: 0.005
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 2e-4
+  schedule: 'adaptive'
+  gamma: 0.99
+  lam: 0.95
+  desired_kl: 0.008
+  max_grad_norm: 1.0
+  dagger_update_freq: 20
+  priv_reg_coef_schedual: [0, 0.1, 2000, 3000]
+  priv_reg_coef_schedual_resume: [0, 0.1, 0, 1]
+  grad_penalty_coef: 0.0
+  normalizer_update_iterations: 3000
+  grad_penalty_coef_schedule: [0.0, 0.0, 700, 1000]
+  std_schedule: [1.0, 0.4, 4000, 1500]
+
+runner:
+  runner_class_name: 'OnPolicyRunnerMimic'
+  policy_class_name: 'ActorCriticMimic'
+  algorithm_class_name: 'PPO'
+  num_steps_per_env: 24
+  max_iterations: 30002
+  save_interval: 500
+  experiment_name: 'test'
+  run_name: ''
+  resume: false
+  load_run: -1
+  checkpoint: -1
+  resume_path: null # Equivalent to None in Python

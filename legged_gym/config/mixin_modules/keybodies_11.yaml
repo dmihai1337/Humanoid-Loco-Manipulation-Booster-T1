@@ -1,0 +1,27 @@
+# @package _global_
+motion:
+  height_offset: 0.0 
+  key_bodies:
+    - left_hand_tip
+    - right_hand_tip
+    - left_hand_link
+    - right_hand_link
+    - left_foot_link
+    - right_foot_link
+    - Shank_Left
+    - Shank_Right
+    - AL3
+    - AR3
+    - head_eye
+  upper_key_bodies:
+    - left_hand_tip
+    - right_hand_tip
+    - left_hand_link
+    - right_hand_link
+    - AL3
+    - AR3
+    - head_eye
+
+env:
+  num_key_bodies: 11
+  delta_student_dim: 36

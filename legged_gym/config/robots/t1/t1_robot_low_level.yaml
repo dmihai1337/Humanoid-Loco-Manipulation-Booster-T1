@@ -1,0 +1,133 @@
+defaults:
+  - t1_robot@asset
+  - _self_
+
+motion:
+  height_offset: 0.0
+
+init_state:
+  ang_vel:
+  - 0.0
+  - 0.0
+  - 0.0
+
+  default_joint_angles:
+    AAHead_yaw: 0.0
+    Head_pitch: 0.0
+    Left_Shoulder_Pitch: 0.2
+    Left_Shoulder_Roll: -1.35
+    Left_Elbow_Pitch: 0.0
+    Left_Elbow_Yaw: -0.5
+    Right_Shoulder_Pitch: 0.2
+    Right_Shoulder_Roll: 1.35
+    Right_Elbow_Pitch: 0.0
+    Right_Elbow_Yaw: 0.5
+    Waist: 0.0
+    Left_Hip_Pitch: -0.2
+    Left_Hip_Roll: 0.0
+    Left_Hip_Yaw: 0.0
+    Left_Knee_Pitch: 0.4
+    Left_Ankle_Pitch: -0.25
+    Left_Ankle_Roll: 0.0
+    Right_Hip_Pitch: -0.2
+    Right_Hip_Roll: 0.0
+    Right_Hip_Yaw: 0.0
+    Right_Knee_Pitch: 0.4
+    Right_Ankle_Pitch: -0.25
+    Right_Ankle_Roll: 0.0
+  lin_vel:
+  - 0.0
+  - 0.0
+  - 0.0
+  pos:
+  - 0
+  - 0
+  - 1.0
+  rot:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+
+env:
+  dof_err_w:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+
+asset:
+  dof_armature: [0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005, 0.005]
+  hand_name: ['right_hand_link', 'left_hand_link']
+  lower_arm_name: hand_link
+  file: '{LEGGED_GYM_ROOT_DIR}/../assets/T1/T1_serial_with_tip.urdf'
+
+control:
+  damping:
+    'AAHead_yaw': 0.2
+    'Head_pitch': 0.2
+    'Left_Shoulder_Pitch': 0.5
+    'Left_Shoulder_Roll': 0.5
+    'Left_Elbow_Pitch': 0.5
+    'Left_Elbow_Yaw': 0.5
+    'Right_Shoulder_Pitch': 0.5
+    'Right_Shoulder_Roll': 0.5
+    'Right_Elbow_Pitch': 0.5
+    'Right_Elbow_Yaw': 0.5
+    'Waist': 5.0
+    'Left_Hip_Pitch': 5.0
+    'Left_Hip_Roll': 5.0
+    'Left_Hip_Yaw': 5.0
+    'Left_Knee_Pitch': 5.0
+    'Left_Ankle_Pitch': 3.0
+    'Left_Ankle_Roll': 3.0
+    'Right_Hip_Pitch': 5.0
+    'Right_Hip_Roll': 5.0
+    'Right_Hip_Yaw': 5.0
+    'Right_Knee_Pitch': 5.0
+    'Right_Ankle_Pitch': 3.0
+    'Right_Ankle_Roll': 3.0
+
+  stiffness: 
+    'AAHead_yaw': 20
+    'Head_pitch': 20
+    'Left_Shoulder_Pitch': 20
+    'Left_Shoulder_Roll': 20
+    'Left_Elbow_Pitch': 20
+    'Left_Elbow_Yaw': 20
+    'Right_Shoulder_Pitch': 20
+    'Right_Shoulder_Roll': 20
+    'Right_Elbow_Pitch': 20
+    'Right_Elbow_Yaw': 20
+    'Waist': 200
+    'Left_Hip_Pitch': 200
+    'Left_Hip_Roll': 200
+    'Left_Hip_Yaw': 200
+    'Left_Knee_Pitch': 200
+    'Left_Ankle_Pitch': 50
+    'Left_Ankle_Roll': 50
+    'Right_Hip_Pitch': 200
+    'Right_Hip_Roll': 200
+    'Right_Hip_Yaw': 200
+    'Right_Knee_Pitch': 200
+    'Right_Ankle_Pitch': 50
+    'Right_Ankle_Roll': 50

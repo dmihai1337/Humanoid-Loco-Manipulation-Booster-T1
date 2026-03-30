@@ -1,0 +1,25 @@
+defaults:
+  - default_rewards
+  - _self_
+
+clip_rewards: false
+cycle_time: 0.64
+feet_air_time_target: 0.5
+feet_height_target: 0.2
+max_contact_force: 100.0
+max_dist: 0.4
+max_knee_dist: 0.4
+min_dist: 0.1
+num_lower_body: 0
+regularization_names: []
+regularization_scale_curriculum: false
+regularization_scale_gamma: 0.0001
+regularization_scale_range:
+- 0.8
+- 2.0
+root_height_diff_threshold: 0.2
+target_feet_height: 0.1
+termination_height: 0.5
+termination_pitch: 1.0
+termination_roll: 1.0
+tracking_sigma_ang: 0.125

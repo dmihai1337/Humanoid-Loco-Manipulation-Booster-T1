@@ -1,0 +1,17 @@
+defaults:
+  - humanoid_char_rewards
+  - _self_
+
+regularization_scale: 2.0
+action_rate: {scale: -0.01}
+ang_vel_xy: {scale: -0.01}
+ankle_dof_acc: {scale: -1.0e-07}
+ankle_dof_vel: {scale: -0.0002}
+dof_acc: {scale: -5.0e-08}
+dof_pos_limits: {scale: -5.0}
+dof_torque_limits: {scale: -1.0}
+dof_vel: {scale: -0.0001}
+feet_contact_forces: {scale: -0.0005}
+feet_slip: {scale: -0.1}
+feet_stumble: {scale: -1.25}
+alive: {scale: 1.0}

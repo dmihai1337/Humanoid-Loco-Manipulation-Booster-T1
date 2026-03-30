@@ -1,0 +1,31 @@
+action_buf_len: 8
+action_delay: true
+added_com_range:
+- -0.05
+- 0.05
+added_mass_range:
+- -3.0
+- 3
+friction_range:
+- 0.1
+- 2.0
+max_push_force_end_effector: 20.0
+max_push_vel_xy: 1.0
+motor_strength_range:
+- 0.8
+- 1.2
+push_end_effector: true
+push_end_effector_interval_s: 2
+push_interval_s: 4
+push_robots: true
+randomize_base_com: true
+randomize_base_mass: true
+randomize_friction: true
+randomize_motor: true
+# Needed for Humanoid Char and later
+domain_rand_general: true
+gravity_rand_interval_s: 4
+gravity_range:
+- -0.1
+- 0.1
+randomize_gravity: true

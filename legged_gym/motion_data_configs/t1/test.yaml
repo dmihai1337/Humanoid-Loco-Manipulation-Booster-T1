@@ -1,0 +1,5 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/twist_motion_dataset_t1/twist_motion_dataset' # Relative path from motion_data_configs to data directory
+motions:
+- file: ACCAD/B3_-_walk1_stageii.pkl
+  weight: 0.1
+  description: walking motion

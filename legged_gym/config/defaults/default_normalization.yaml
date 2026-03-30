@@ -1,0 +1,7 @@
+clip_actions: 5.0
+clip_observations: 100.0
+obs_scales:
+  ang_vel: 0.25
+  dof_pos: 1.0
+  dof_vel: 0.05
+  imu: 0.5

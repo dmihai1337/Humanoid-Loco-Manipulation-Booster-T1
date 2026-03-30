@@ -1,0 +1,14 @@
+runner:
+  policy_class_name             : 'ActorCriticMimic'
+  algorithm_class_name          : 'DaggerPPO'
+  runner_class_name             : 'OnPolicyDaggerRunner'
+  eval_student                  : False
+  teacher_checkpoint            : -1
+  teacher_experiment_name       : test
+  teacher_proj_name             : t1_visual_priv_mimic
+  warm_iters                    : 100
+
+algorithm:
+  dagger_coef               : 0.1
+  dagger_coef_anneal_steps  : 60000
+  dagger_coef_min           : 0.01

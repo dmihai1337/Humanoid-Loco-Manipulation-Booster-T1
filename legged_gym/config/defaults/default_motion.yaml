@@ -1,0 +1,3 @@
+  motion_curriculum: true
+  motion_curriculum_gamma: 0.01
+  reset_consec_frames: 30

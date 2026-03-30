@@ -1,0 +1,56 @@
+root_path: '{LEGGED_GYM_ROOT_DIR}/../motion_datasets/twist_motion_dataset_t1/twist_motion_dataset/ACCAD'
+motions:
+  - file: A1-_Stand_stageii.pkl
+    weight: 100.0
+    description: Stand stage II (variant 1)
+  - file: A1_-_Stand_stageii.pkl
+    weight: 100.0
+    description: Stand stage II (variant 2)
+  - file: A2-_Sway_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (variant 1)
+  - file: A2_-_Sway_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (variant 2)
+  - file: A2_-_Sway_t2_stageii.pkl
+    weight: 100.0
+    description: Sway stage II (t2)
+  - file: A3-_Swing_arms_stageii.pkl
+    weight: 100.0
+    description: Swing arms stage II
+  - file: A3_-_Swing_stageii.pkl
+    weight: 100.0
+    description: Swing stage II (variant 1)
+  - file: A3_-_Swing_t2_stageii.pkl
+    weight: 100.0
+    description: Swing stage II (t2)
+  - file: A4-_Look_Around_stageii.pkl
+    weight: 100.0
+    description: Look around stage II
+  - file: A4_-_look_stageii.pkl
+    weight: 100.0
+    description: Look stage II (variant)
+  - file: A5_-_pick_up_box_stageii.pkl
+    weight: 100.0
+    description: Pick up box stage II (variant 1)
+  - file: A5-_Pick_up_box_stageii.pkl
+    weight: 100.0
+    description: Pick up box stage II (variant 2)
+  - file: A6-_Box_lift_stageii.pkl
+    weight: 100.0
+    description: Box lift stage II
+  - file: A6_-_lift_box_stageii.pkl
+    weight: 100.0
+    description: Lift box stage II (variant 1)
+  - file: A6-_lift_box_t2_stageii.pkl
+    weight: 100.0
+    description: Lift box stage II (t2)
+  - file: A7_-_crouch_stageii.pkl
+    weight: 100.0
+    description: Crouch stage II (variant 1)
+  - file: A14_-_stand_to_skip_stageii.pkl
+    weight: 100.0
+    description: Stand to skip stage II
+  - file: A15_-_skip_to_stand_stageii.pkl
+    weight: 100.0
+    description: Skip to stand stage II

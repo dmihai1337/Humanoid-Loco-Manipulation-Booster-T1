@@ -1,0 +1,19 @@
+# @package _global_
+frozen_student:
+  apply_noise: true
+  checkpoint: 10000
+  delta_clip: 0.1
+  normalize_obs: true
+  model_path: ''
+  experiment_name: 1223_walk_rlbcstu
+  proj_name: t1_stu_rl
+  variant: visual
+
+env:
+  low_level_history_len: 10
+  low_level_n_proprio: 0
+  low_level_num_actions: 23
+  low_level_num_mimic_obs: 0
+  low_level_num_obs_single: 0
+  low_level_num_observations: 0
+  low_level_num_privileged_observations: 0

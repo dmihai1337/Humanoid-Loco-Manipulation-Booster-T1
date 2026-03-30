@@ -1,0 +1,26 @@
+# @package _global_
+defaults:
+  - /tasks/visual_mimic_t1_priv_base
+  - /robots/t1/t1_robot_adjustments@_global_
+  - /mixin_modules/keybodies_11
+  - /mixin_modules/box_adjustments
+  - /mixin_modules/frozen_student_adjustments
+  - /defaults/default_visual@visual
+  - /rewards/high_level_box_rewards@rewards
+  - _self_          # Local variables below overwrite everything above
+
+env:
+  obs_type: 'student'
+  enable_mimic: False
+  num_actions: 36
+  enable_camera_viz: false
+  root_state_observation_size: 3
+  use_box_in_proprio: false
+  use_visual_obs: true
+  num_envs: 2048
+
+visual:
+  enabled: true
+
+frozen_student:
+  model_path: '{LEGGED_GYM_ROOT_DIR}/models/t1_best_ll_stu_11kp.pt'

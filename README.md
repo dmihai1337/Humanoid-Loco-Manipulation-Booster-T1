@@ -4,6 +4,8 @@ This project implements a **locomanipulation task** — pushing a box — using 
 
 ---
 
+Group project members: Simon Schmidt, Mengxuan Gu, Haoliang Huang, Mihai-Andrei Dancu
+
 ## Task Overview
 
 The robot learns to walk up to a 1 m³ box and push it forward using whole-body coordination. The task requires simultaneous locomotion and manipulation (locomanipulation): the T1 robot must maintain balance, approach the box, orient its gaze toward the target, and apply sustained force to move the box in the desired direction — all while producing a natural walking gait.
@@ -49,3 +51,7 @@ Configured in `legged_gym/config/mixin_modules/box_adjustments.yaml`:
 The Booster T1 is a 23-DOF humanoid with head (2), dual arms (10), waist (1), and legs (12). Key tracked bodies include hand tips, foot links, shanks, upper arms, and the head-mounted camera (`head_eye`). Robot models live under `assets/T1/`.
 
 ---
+
+https://github.com/user-attachments/assets/cf2f6943-f4cf-49aa-b3ce-a14c62ed3ccd
+
+https://github.com/user-attachments/assets/b8937229-a846-43c4-a6eb-e32596928fc7
